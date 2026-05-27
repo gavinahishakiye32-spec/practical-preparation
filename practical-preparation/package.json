@@ -1,0 +1,14 @@
+{
+  "name": "ruga-business",
+  "version": "1.0.0",
+  "description": "Fullstack app",
+  "main": "backend-project/server.js",
+  "license": "MIT",
+  "files": [
+    "backend-project",
+    "frontend-project"
+  ],
+  "scripts": {
+    "start": "node init && node backend-project/server.js"
+  }
+}
